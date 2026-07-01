@@ -1,0 +1,6 @@
+{
+  "name": "VSTEP Speaking Part 3 Practice Board",
+  "description": "An interactive practice tool for VSTEP Speaking Part 3 Topic Development, featuring automated timers, interactive mind maps, and band comparisons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
